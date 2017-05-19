@@ -2,6 +2,8 @@
 
 DE0にはPROGモードとRUNモードの2種類のプログラムモードがある．
 
+![DE0](https://github.com/khrd/verilogHDL_DE0/blob/picture/picture/lesson0_prog_sw.png)
+
 ## RUNモード
 
 プログラムは内部RAMに格納される．電源を切ると揮発してしまうが，高速に書き込むことができデバックがしやすい．
