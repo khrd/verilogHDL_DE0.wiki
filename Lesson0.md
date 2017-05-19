@@ -15,3 +15,17 @@ DE0にはPROGモードとRUNモードの2種類のプログラムモードがあ
 > [アルティマの参考文献](http://www.altima.jp/products/devices/config/)
 
 # Lesson0 Verilog入門
+
+Verilog HDLはプログラムをモジュールごとに作成する．
+例えば，以下のコードは
+```v
+module HexCounter(clk, Q);
+    input clk;
+    output [3:0] Q;
+endmodule
+```
+ブロック図で表すと下図のようになり，
+![block](https://github.com/khrd/verilogHDL_DE0/blob/picture/picture/lesson0_block.png)
+
+これらのブロック図が組み合わさることでプログラムを構成することができる．
+
