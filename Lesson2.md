@@ -6,3 +6,5 @@
 
 ## モジュールのブロック図
 
+![Lesson2_block](https://github.com/khrd/verilogHDL_DE0/blob/picture/picture/lesson2_block.png?raw=true)
+
